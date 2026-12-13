@@ -1,0 +1,20 @@
+{
+  "slug": "how-to-book-a-truck",
+  "title": "How to Book a Truck for Goods Transport",
+  "date": "2026-12-13",
+  "description": "Truck booking for goods transport starts with cargo weight, vehicle selection and freight terms. Learn what to check before arranging your next shipment.",
+  "sections": [
+    {
+      "heading": "Prepare your shipment details",
+      "text": "Record the pickup and delivery addresses, weight, dimensions, packaging and preferred dispatch date. A transporter needs these details to identify a suitable vehicle."
+    },
+    {
+      "heading": "Compare freight quotations",
+      "text": "Ask whether tolls, loading, unloading, waiting charges and taxes are included. Confirm payment terms in writing before dispatch."
+    },
+    {
+      "heading": "Verify the vehicle and delivery process",
+      "text": "Check the transporter identity, vehicle registration, permit, insurance and driver details. Agree on proof of delivery and responsibility for cargo damage."
+    }
+  ]
+}
