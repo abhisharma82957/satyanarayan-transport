@@ -49,7 +49,8 @@ export default function sitemap() {
 
   const blogs = [
     'full-truck-load-vs-part-load',
-    'how-to-book-a-truck'
+    'how-to-book-a-truck',
+    'transport-services-in-delhi'
   ];
 
   return [
